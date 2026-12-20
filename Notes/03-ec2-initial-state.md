@@ -1,4 +1,4 @@
-# 02 - Successful Connection & Initial State
+# 03 - Successful Connection & Initial State
 *Date: 2026-12-06*
 
 ## Goal: Verify connectivity using WSL and document initial state
